@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOSO PIZZA - Login</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-color: #f7f1e7;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23d8c3a5' stroke-width='1.4' opacity='0.55'%3E%3Cpath d='M55 25 L105 95 L25 95 Z'/%3E%3Cpath d='M25 95 Q65 112 105 95'/%3E%3Ccircle cx='58' cy='70' r='5'/%3E%3Ccircle cx='78' cy='80' r='4'/%3E%3Ccircle cx='46' cy='83' r='3.5'/%3E%3Cpath d='M165 125 L205 185 L125 185 Z'/%3E%3Cpath d='M125 185 Q165 202 205 185'/%3E%3Ccircle cx='165' cy='162' r='5'/%3E%3Ccircle cx='180' cy='173' r='3.5'/%3E%3Ccircle cx='148' cy='174' r='4'/%3E%3C/g%3E%3Cg fill='%23d4a853' opacity='0.5'%3E%3Cpath d='M160 35 L164 46 L175 50 L164 54 L160 65 L156 54 L145 50 L156 46 Z'/%3E%3Cpath d='M45 155 L48 163 L56 166 L48 169 L45 177 L42 169 L34 166 L42 163 Z'/%3E%3Ccircle cx='120' cy='40' r='2.5'/%3E%3Ccircle cx='188' cy='85' r='3'/%3E%3Ccircle cx='85' cy='190' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: repeat;
+    }
+    header {
+      background-color: #1e3a5f;
+      color: #f5e6d3;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+      border-bottom: 3px solid #e6d3b3;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: bold; color: #e6d3b3; }
+    .brand img { width: 45px; height: 45px; border-radius: 50%; border: 2px solid #e6d3b3; object-fit: cover; }
+    nav a {
+      color: #f5e6d3;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    nav a:hover, nav a.active { color: #e6d3b3; text-decoration: underline; }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 25px 15px;
+    }
+    .main-brand { margin-bottom: 16px; }
+    .main-brand h1 { color: #1e3a5f; font-size: 32px; letter-spacing: 2px; }
+    .login-box {
+      background-color: #1e3a5f;
+      color: #f5e6d3;
+      padding: 28px 30px;
+      border-radius: 14px;
+      width: 325px;
+      text-align: center;
+      box-shadow: 0 10px 28px rgba(30, 58, 95, 0.35);
+    }
+    .login-box img {
+      width: 85px;
+      height: 85px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 10px;
+      border: 3px solid #f5e6d3;
+    }
+    .login-box h2 { margin-bottom: 16px; font-size: 20px; }
+    .login-box label {
+      display: block;
+      text-align: left;
+      font-size: 13px;
+      margin-bottom: 5px;
+    }
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 14px;
+      border: none;
+      border-radius: 6px;
+      background-color: #fffaf5;
+      color: #1e3a5f;
+    }
+    .login-box button {
+      width: 100%;
+      padding: 11px;
+      background-color: #e6d3b3;
+      color: #1e3a5f;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .login-box button:hover { background-color: #d4bc94; }
+    #message {
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: bold;
+      min-height: 18px;
+    }
+    .error { color: #ff8a8a; }
+    .success { color: #90ee90; }
+    .extra-links { margin-top: 14px; font-size: 13px; }
+    .extra-links a {
+      color: #e6d3b3;
+      text-decoration: none;
+      display: block;
+      margin-top: 6px;
+    }
+    .extra-links a:hover { text-decoration: underline; }
+    footer {
+      background-color: #1e3a5f;
+      color: #f5e6d3;
+      text-align: center;
+      padding: 15px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="logo.jpg" alt="SOSO PIZZA Logo">
+      <span>★ SOSO PIZZA ★</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="login.html" class="active">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="main-brand">
+      <h1>★ SOSO PIZZA ★</h1>
+    </div>
+
+    <div class="login-box">
+      <img src="logo.jpg" alt="SOSO PIZZA Logo">
+      <h2>Login Page</h2>
+      <form id="loginForm" aria-label="Login Form">
+        <label for="username">Username or Email</label>
+        <input type="text" id="username" placeholder="Enter username or email" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+        <div id="message"></div>
+      </form>
+      <div class="extra-links">
+        <a href="#">Forgot Password?</a>
+        <a href="index.html">&larr; Return to Home Page</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Contact: info@sosopizza.com | Dammam, Saudi Arabia</p>
+    <p>
+      <a href="https://www.snapchat.com" target="_blank">Snapchat</a> |
+      <a href="https://www.instagram.com" target="_blank">Instagram</a>
+    </p>
+    <p>&copy; 2026 SOSO PIZZA. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // يمنع إعادة تحميل الصفحة
+
+      const userInput = document.getElementById("username").value.trim();
+      const passInput = document.getElementById("password").value;
+      const messageBox = document.getElementById("message");
+
+      // البيانات الصحيحة
+      const correctUser = "soso";
+      const correctEmail = "soso@sosopizza.com";
+      const correctPass = "123456";
+
+      if ((userInput === correctUser || userInput === correctEmail) && passInput === correctPass) {
+        messageBox.textContent = "Login successful! Redirecting...";
+        messageBox.className = "success";
+        setTimeout(() => {
+          window.location.href = "index.html";
+        }, 1200);
+      } else {
+        messageBox.textContent = "Invalid username or password!";
+        messageBox.className = "error";
+      }
+    });
+  </script>
+</body>
+</html>

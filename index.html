@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOSO PIZZA - Home & Menu</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+    body {
+      background-color: #f7f1e7;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%23d8c3a5' stroke-width='1.4' opacity='0.55'%3E%3Cpath d='M55 25 L105 95 L25 95 Z'/%3E%3Cpath d='M25 95 Q65 112 105 95'/%3E%3Ccircle cx='58' cy='70' r='5'/%3E%3Ccircle cx='78' cy='80' r='4'/%3E%3Ccircle cx='46' cy='83' r='3.5'/%3E%3Cpath d='M165 125 L205 185 L125 185 Z'/%3E%3Cpath d='M125 185 Q165 202 205 185'/%3E%3Ccircle cx='165' cy='162' r='5'/%3E%3Ccircle cx='180' cy='173' r='3.5'/%3E%3Ccircle cx='148' cy='174' r='4'/%3E%3C/g%3E%3Cg fill='%23d4a853' opacity='0.5'%3E%3Cpath d='M160 35 L164 46 L175 50 L164 54 L160 65 L156 54 L145 50 L156 46 Z'/%3E%3Cpath d='M45 155 L48 163 L56 166 L48 169 L45 177 L42 169 L34 166 L42 163 Z'/%3E%3Ccircle cx='120' cy='40' r='2.5'/%3E%3Ccircle cx='188' cy='85' r='3'/%3E%3Ccircle cx='85' cy='190' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+      background-repeat: repeat;
+      color: #1e3a5f;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background-color: #1e3a5f;
+      color: #f5e6d3;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 30px;
+      border-bottom: 3px solid #e6d3b3;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: bold; color: #e6d3b3; }
+    .brand img { width: 45px; height: 45px; border-radius: 50%; border: 2px solid #e6d3b3; object-fit: cover; }
+    nav a { color: #f5e6d3; text-decoration: none; margin-left: 20px; font-weight: 600; font-size: 14px; }
+    nav a:hover, nav a.active { color: #e6d3b3; text-decoration: underline; }
+    main { max-width: 900px; width: 100%; margin: 25px auto; padding: 0 15px; flex: 1; }
+    .promo-banner {
+      background-color: #1e3a5f;
+      color: #f5e6d3;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(30, 58, 95, 0.15);
+    }
+    .promo-banner h2 { font-size: 24px; color: #e6d3b3; margin-bottom: 5px; }
+    .promo-banner p { font-size: 14px; }
+    h2.section-title { text-align: center; margin-bottom: 18px; font-size: 26px; color: #1e3a5f; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: rgba(255, 250, 245, 0.96);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(30, 58, 95, 0.15);
+    }
+    th, td { padding: 14px; text-align: center; border-bottom: 1px solid #e6d3b3; }
+    th { background-color: #1e3a5f; color: #e6d3b3; font-size: 15px; }
+    td img { width: 100px; height: 80px; object-fit: cover; border-radius: 8px; border: 2px solid #e6d3b3; }
+    .item-name { font-weight: bold; font-size: 16px; color: #1e3a5f; }
+    .price { font-weight: bold; color: #d49a3b; font-size: 15px; }
+    footer {
+      background-color: #1e3a5f;
+      color: #f5e6d3;
+      text-align: center;
+      padding: 15px;
+      font-size: 12px;
+      margin-top: 30px;
+    }
+    footer p { margin-bottom: 6px; }
+    footer a { color: #e6d3b3; text-decoration: none; margin: 0 6px; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="logo.jpg" alt="SOSO PIZZA Logo">
+      <span>★ SOSO PIZZA ★</span>
+    </div>
+    <nav aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="promo-banner">
+      <h2>Special Offer: Buy 1 Pizza, Get 1 Free!</h2>
+      <p>Freshly baked daily in Dammam. Order now or dine in!</p>
+    </section>
+
+    <h2 class="section-title">★ Our Pizza Menu ★</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Item Name</th>
+          <th>Price</th>
+          <th>Image</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="item-name">SOSO Royal Margherita Pizza</td>
+          <td class="price">75 SAR</td>
+          <td><img src="margherita.jpg" alt="SOSO Royal Margherita Pizza"></td>
+        </tr>
+        <tr>
+          <td class="item-name">SOSO Truffle Pepperoni Pizza</td>
+          <td class="price">95 SAR</td>
+          <td><img src="pepperoni.jpg" alt="SOSO Truffle Pepperoni Pizza"></td>
+        </tr>
+        <tr>
+          <td class="item-name">SOSO Signature BBQ Chicken Pizza</td>
+          <td class="price">110 SAR</td>
+          <td><img src="bbq.jpg" alt="SOSO Signature BBQ Chicken Pizza"></td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>Contact: info@sosopizza.com | Dammam, Saudi Arabia</p>
+    <p>
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a> |
+      <a href="#">Accessibility Statement</a>
+    </p>
+    <p>&copy; 2026 SOSO PIZZA. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
